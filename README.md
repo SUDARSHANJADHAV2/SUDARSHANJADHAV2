@@ -1,78 +1,101 @@
+<!--
+  Profile README for github.com/SUDARSHANJADHAV2 (repo: SUDARSHANJADHAV2/SUDARSHANJADHAV2)
+  Theme: Obsidian × Amber Orange (#F97316) × Emerald (#3FB950) — Dark & Light Mode Adaptive
+  Zero broken local ./cards/ dependencies. Snake & 3D Skyline require the two GitHub Actions below.
+-->
+
+<!-- 🌊 Hero Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=200&section=header&text=SUDARSHAN%20JADHAV&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20Systems%20That%20Think%20%7C%20AI%20%C3%97%20Backend%20%C3%97%20Research&descAlignY=56&descColor=ffa500" width="100%"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:7c2d12,100:f97316&height=210&section=header&text=Sudarshan%20Jadhav&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%C3%97%20Backend%20%C3%97%20HPC%20Systems%20%C2%B7%20Published%20Researcher&descAlignY=60&descSize=17&descColor=fde68a" alt="Sudarshan Jadhav — AI, Backend, and HPC Systems Engineer" />
 </div>
+
+<!-- ⌨️ Animated Intro -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=F97316&center=true&vCenter=true&width=820&height=42&lines=HPC%20Systems%20Admin%20(HPCSA)%20%40%20C-DAC%20ACTS%20Pune;Published%20Researcher%20%C2%B7%20IJARCCE%20Vol.%2015%2C%20Issue%202%20(Feb%202026);1%2C000%2B%20Day%20GitHub%20Streak%20%C2%B7%20500%2B%20LeetCode%20Problems%20Solved;Building%20High-Throughput%20Java%20Systems%20%26%20Applied%20AI;Open%20to%20Backend%20%C2%B7%20AI%2FML%20%C2%B7%20Systems%20Engineering%20Roles" alt="Sudarshan Jadhav introduction" />
+</p>
+
+<!-- 🔗 Primary CTA & Social Links -->
+<p align="center">
+  <a href="mailto:officialsudarshanjadhav@gmail.com?subject=Role%20for%20Sudarshan%20Jadhav"><img src="https://img.shields.io/badge/Hire%20Me-3FB950?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Hire Me" /></a>
+  <a href="https://www.linkedin.com/in/sudarshan-santaji-jadhav/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/SUDARSHANJADHAV2/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=0d1117" alt="LeetCode" /></a>
+  <a href="https://github.com/SUDARSHANJADHAV2"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://x.com/SUDARSHAN2171"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+</p>
+
+<!-- 📊 Live Profile Pulse Badges -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=SUDARSHANJADHAV2&label=Profile%20Views&color=f97316&labelColor=0d1117&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/SUDARSHANJADHAV2?label=Followers&style=for-the-badge&color=3fb950&labelColor=0d1117&logo=github" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/stars/SUDARSHANJADHAV2?affiliations=OWNER&label=Stars&style=for-the-badge&color=f59e0b&labelColor=0d1117&logo=github" alt="GitHub Stars" />
+</p>
 
 <br/>
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/sudarshan-santaji-jadhav/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>&nbsp;
-  <a href="mailto:officialsudarshanjadhav@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>&nbsp;
-  <a href="https://leetcode.com/u/SUDARSHANJADHAV2/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-  </a>&nbsp;
-  <a href="https://github.com/SUDARSHANJADHAV2">
-    <img src="https://img.shields.io/badge/GitHub-ffffff?style=for-the-badge&logo=github&logoColor=black"/>
-  </a>&nbsp;
-  <a href="https://x.com/SUDARSHAN2171">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/>
-  </a>
-</div>
+<!-- 💼 3-Column Recruiter Scan -->
+<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" width="32" alt="" /> Why hire me</h2>
 
-<br/>
+<table align="center" width="100%">
+<tr>
+<td width="33%" valign="top" align="center">
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Brain.png" width="52" alt="" />
+<h3>Published AI/ML<br>that ships</h3>
+<p align="left">Built <b>KrushiAI</b> — a CNN plant disease detector (<b>96.5% accuracy</b>, 38 classes, 70k+ images) and Random Forest crop recommender (<b>99.55% accuracy</b>) that cut manual analysis time by <b>70%</b>. Peer-reviewed in <a href="https://doi.org/10.17148/IJARCCE.2026.15204">IJARCCE (Feb 2026)</a>.</p>
+</td>
+<td width="33%" valign="top" align="center">
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="52" alt="" />
+<h3>High-performance<br>Java &amp; Backend</h3>
+<p align="left"><b>15+ Java systems</b> built independently — from a pure-Java multithreaded <b>DPI Engine</b> (4 FastPath workers, zero contention, L7 TLS/DNS/HTTP) to full-stack <b>Spring Boot + JWT + React</b> applications.</p>
+</td>
+<td width="33%" valign="top" align="center">
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="52" alt="" />
+<h3>HPC Systems &amp;<br>Consistency</h3>
+<p align="left">Training in <b>HPC Systems Administration (HPCSA)</b> at C-DAC ACTS Pune. <b>1,000+ day GitHub streak</b> since Jan 2024, <b>500+ LeetCode</b> problems solved, and former <b>Secretary of AISA</b> (10+ events, 100+ peers).</p>
+</td>
+</tr>
+</table>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=SUDARSHANJADHAV2&label=Profile%20Views&color=ff6600&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/SUDARSHANJADHAV2?label=Followers&style=for-the-badge&color=2ea44f&labelColor=000000" />
-</div>
+<p align="center">
+  <b>Looking for:</b> Backend Engineer (Java / Spring Boot) · AI/ML Engineer · Systems &amp; HPC Engineer<br/>
+  <b>Based in:</b> Pune, India (IST) · <b>Education:</b> B.Tech CSE (AI), DKTE Ichalkaranji (Class of 2026)<br/>
+  <a href="mailto:officialsudarshanjadhav@gmail.com?subject=Role%20for%20Sudarshan%20Jadhav"><b>📫 officialsudarshanjadhav@gmail.com</b></a> · resume on request
+</p>
 
 ---
 
-```
-╔══════════════════════════════════════════════════════════════════════╗
-║                                                                      ║
-║    ❯ whoami                                                          ║
-║                                                                      ║
-║      Sudarshan Santaji Jadhav                                        ║
-║      AI × Backend Engineer  |  Published Researcher                  ║
-║      B.Tech CSE (AI) @ DKTE Ichalkaranji  |  Graduated Jun 2026      ║
-║      Building systems that think, scale, and solve real problems.    ║
-║                                                                      ║
-╚══════════════════════════════════════════════════════════════════════╝
-```
+<!-- 👨‍💻 $ whoami — About & Terminal Card -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=1800&pause=1200&color=F97316&center=true&vCenter=true&width=420&height=38&lines=%24+whoami" alt="whoami" />
+</p>
 
-<br/>
-
-## ⚡ TLDR — What I Actually Do
-
-<table>
+<table align="center" width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="55%" valign="top">
 
-**🧠 AI/ML**
-- Published CNN plant disease detector — 96.5% accuracy on 38 classes, 70k+ images
-- Random Forest crop recommender — 99.55% accuracy
-- NLP pipelines with TensorFlow, Scikit-learn, LDA
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="26" alt="" /> About me</h3>
 
-**☕ Java Backend**
-- 15+ Java systems built independently
-- High-throughput DPI engine with multithreaded FastPath (4 workers, zero contention)
-- Spring Boot, JWT auth, role-based access, REST APIs
+I'm **Sudarshan Santaji Jadhav** — an engineer working at the intersection of **applied AI**, **Java backend architecture**, and **Linux / HPC infrastructure**.
+
+- 🟠 **Now:** HPC Systems Administration (HPCSA) @ **C-DAC ACTS Pune**
+- 🎓 **Education:** B.Tech CSE (AI) @ **DKTE Ichalkaranji** (graduated Jun 2026)
+- 📄 **Research:** Published in **IJARCCE** Vol. 15, Issue 2 (Feb 2026)
+- 🏛️ **Leadership:** Former Secretary, **AISA** — organized 10+ events &amp; mentored 100+ peers
+- 🌿 **Building:** Multilingual support for **KrushiAI** &amp; deeper Distributed Systems projects
 
 </td>
-<td width="50%" valign="top">
+<td width="45%" valign="middle">
 
-**📄 Published Research**
-- IJARCCE Vol. 15, Issue 2, Feb 2026
-- DOI: [10.17148/IJARCCE.2026.15204](https://doi.org/10.17148/IJARCCE.2026.15204)
+```bash
+sudarshan@cdac-pune ~ $ neofetch --brief
 
-**🏛️ Leadership**
-- Secretary, AISA (AI Students Association)
-- Organized 10+ events for 100+ peers
-- Mentored on GitHub, open-source, and career tracks
+OS       : Linux / HPC Stack (Slurm)
+Focus    : AI × Backend × Systems
+Languages: Java · Python · C++ · SQL
+Streak   : 1,000+ days (since Jan 2024)
+LeetCode : 500+ solved (Java & C++)
+Research : DOI 10.17148/IJARCCE.2026.15204
+Status   : Open to engineering roles
+```
 
 </td>
 </tr>
@@ -80,326 +103,265 @@
 
 ---
 
-## 🔥 GitHub Streak
-
-<div align="center">
-  <img src="./cards/streak.svg" alt="GitHub streak" width="70%" />
-</div>
-
-<br/>
+<!-- 📄 Published Research Spotlight -->
+<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Check%20Mark%20Button.png" width="30" alt="" /> Proof of work: published research</h2>
 
 <div align="center">
 
-> 🟠 **1,000+ day longest streak** · Building almost every day since Jan 2024
+| Venue | Focus | Key Results | Proof |
+|:--|:--|:--|:--|
+| **IJARCCE**<br/>Vol. 15, Issue 2 · Feb 2026 | **KrushiAI** — CNN plant disease detection &amp; Random Forest crop recommendation | **96.5% accuracy** (38 classes, 70k+ images) · **99.55% crop accuracy** · **70% faster** analysis | [![DOI](https://img.shields.io/badge/DOI-10.17148%2FIJARCCE.2026.15204-F97316?style=flat-square)](https://doi.org/10.17148/IJARCCE.2026.15204) |
 
 </div>
 
 ---
 
-## 📊 Contribution Activity
+<!-- 🗂️ ~/projects — Featured Projects -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=1800&pause=1200&color=3FB950&center=true&vCenter=true&width=440&height=38&lines=~%2Fprojects+--sort%3Dimpact" alt="projects" />
+</p>
 
-<div align="center">
-  <img src="./cards/activity-graph.svg" alt="Contribution activity graph" width="95%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./cards/stats.svg" alt="GitHub stats" height="190" />&nbsp;
-  <img src="./cards/top-langs.svg" alt="Top languages" height="190" />
-</div>
-
----
-
-## 🌌 3D Contribution Skyline
-
-<div align="center">
-  <img align="center" alt="3D contribution skyline" src="./profile-3d-contrib/profile-night-green.svg" height="500" />
-</div>
-
-<br/>
-
-<div align="center">
-  <sub>Java · JavaScript · HTML · Jupyter Notebook · Python — all stacked up, day by day.</sub>
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./snake/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./snake/github-snake.svg" />
-    <img alt="Snake eating my contributions" src="./snake/github-snake-dark.svg" width="100%" />
-  </picture>
-</div>
-
-<div align="center">
-  <sub>A snake eats my contribution graph — it regenerates itself every day.</sub>
-</div>
-
----
-
-## 🗂️ Project Arsenal
-
-```
-❯ ls ./projects --sort=impact
-```
-
-<br/>
-
-<table>
+<!-- Tip: replace the profile URLs below with direct repo URLs once those 3 repos are public -->
+<table align="center" width="100%">
 <tr>
   <td width="50%" valign="top">
 
 ### 🌿 [KrushiAI](https://github.com/SUDARSHANJADHAV2/KrushiAI)
 **AI-Powered Smart Farming Assistant**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Sklearn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 
-- 🧠 CNN disease detector — **96.5% accuracy**, 38 plant classes, 70k+ images
-- 🌾 Random Forest crop recommender — **99.55% accuracy**
-- ⏱️ Reduced manual analysis time by **70%**
-- 📰 **Published**: IJARCCE Vol.15, Issue 2, Feb 2026
+- **CNN disease detector:** 96.5% accuracy across 38 classes (70k+ images)
+- **Crop recommender:** Random Forest at 99.55% accuracy
+- **Impact:** Reduced manual analysis time by 70%
+- **Status:** Peer-reviewed &amp; published in IJARCCE (Feb 2026); expanding with multilingual support
 
   </td>
   <td width="50%" valign="top">
 
 ### 🔍 [DPI Engine](https://github.com/SUDARSHANJADHAV2)
-**Deep Packet Inspection System**
+**Multithreaded Deep Packet Inspection System**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-00599C?style=flat&logo=cisco&logoColor=white)
-![TLS](https://img.shields.io/badge/TLS-2EA44F?style=flat&logo=letsencrypt&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-00599C?style=flat-square&logo=cisco&logoColor=white)
+![TLS](https://img.shields.io/badge/TLS-2EA44F?style=flat-square&logo=letsencrypt&logoColor=white)
 
-- ⚡ **4 FastPath worker threads**, zero cross-thread contention
-- 🔒 L7 inspection — TLS SNI, DNS, HTTP classification
-- 🚫 Rule-based blocking: IP/domain/port/app
-- ☕ **Pure Java**, zero external dependencies
+- **Concurrency:** 4 FastPath worker threads with zero cross-thread contention
+- **L7 inspection:** TLS SNI, DNS, and HTTP traffic classification
+- **Filtering:** Rule-based blocking by IP, domain, port, and application
+- **Design:** Pure Java with zero external dependencies
 
   </td>
 </tr>
 <tr>
   <td width="50%" valign="top">
 
-### 💰 [Payroll Management System](https://github.com/SUDARSHANJADHAV2)
-**Enterprise-grade Desktop HR Tool**
+### ✈️ [Safar Saathi](https://github.com/SUDARSHANJADHAV2)
+**Full-Stack Travel Booking Platform**
 
-![Java](https://img.shields.io/badge/Java_Swing-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![H2](https://img.shields.io/badge/H2_DB-1E8BC3?style=flat&logo=h2&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Java 21](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-- 👥 Role-based access control (Admin / HR)
-- 🧮 Automated salary calc — HRA, DA, PF, Medical
-- 🛡️ SQL injection prevention via `PreparedStatements`
-- 🚀 Zero-setup deployment with H2 embedded DB
+- **Auth &amp; access:** JWT authentication with role-based access control
+- **Automation:** PDF invoice generation and email notification pipeline
+- **Architecture:** Spring Boot (Java 21) REST API + React/Vite frontend
 
   </td>
   <td width="50%" valign="top">
 
-### ✈️ [Safar Saathi](https://github.com/SUDARSHANJADHAV2)
-**Full-Stack Travel Booking Platform**
+### 💰 [Payroll Management System](https://github.com/SUDARSHANJADHAV2)
+**Enterprise-Grade Desktop HR Tool**
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
-![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![Java Swing](https://img.shields.io/badge/Java_Swing-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![H2 DB](https://img.shields.io/badge/H2_DB-1E8BC3?style=flat-square)
 
-- 🔐 JWT auth + role-based access control
-- 📄 Automated PDF invoice generation
-- 📧 Email notifications pipeline
-- ⚡ React/Vite frontend, Spring Boot Java 21 backend
+- **Security:** Role-based access (Admin / HR) &amp; `PreparedStatements` against SQL injection
+- **Payroll logic:** Automated HRA, DA, PF, and Medical calculations
+- **Deployment:** Zero-setup mode via embedded H2 database
 
   </td>
 </tr>
 </table>
 
----
-
-## 🛠️ Tech Stack
-
-```
-❯ stack --verified --only-defensible
-```
-
-<br/>
-
-### 💻 Languages
-![Java](https://img.shields.io/badge/Java-%23ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)&nbsp;
-![Python](https://img.shields.io/badge/Python-%233776AB?style=for-the-badge&logo=python&logoColor=white)&nbsp;
-![C++](https://img.shields.io/badge/C++-%2300599C?style=for-the-badge&logo=c%2b%2b&logoColor=white)&nbsp;
-![C](https://img.shields.io/badge/C-%2300599C?style=for-the-badge&logo=c&logoColor=white)&nbsp;
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)&nbsp;
-![SQL](https://img.shields.io/badge/SQL-%2300758F?style=for-the-badge&logo=mysql&logoColor=white)&nbsp;
-
-### 🧠 AI / ML
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=TensorFlow&logoColor=white)&nbsp;
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)&nbsp;
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)&nbsp;
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)&nbsp;
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)&nbsp;
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)&nbsp;
-
-### ⚙️ Backend & Frameworks
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)&nbsp;
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)&nbsp;
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)&nbsp;
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)&nbsp;
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)&nbsp;
-
-### 🗄️ Databases & Tools
-![MySQL](https://img.shields.io/badge/MySQL-%234479A1?style=for-the-badge&logo=mysql&logoColor=white)&nbsp;
-![MongoDB](https://img.shields.io/badge/MongoDB-%2347A248?style=for-the-badge&logo=mongodb&logoColor=white)&nbsp;
-![Git](https://img.shields.io/badge/Git-%23F05032?style=for-the-badge&logo=git&logoColor=white)&nbsp;
-![GitHub](https://img.shields.io/badge/GitHub-%23181717?style=for-the-badge&logo=github&logoColor=white)&nbsp;
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)&nbsp;
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)&nbsp;
-
-### ☁️ DevOps & HPC
-![Linux](https://img.shields.io/badge/Linux-%23FCC624?style=for-the-badge&logo=linux&logoColor=black)&nbsp;
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)&nbsp;
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)&nbsp;
-![Slurm](https://img.shields.io/badge/Slurm-0A66C2?style=for-the-badge)&nbsp;
-
-### 🧰 IDEs & Platforms
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)&nbsp;
-![IntelliJ](https://img.shields.io/badge/IntelliJ-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)&nbsp;
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=google-colab&logoColor=black)&nbsp;
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)&nbsp;
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21F?style=for-the-badge&logo=huggingface&logoColor=black)&nbsp;
+<p align="center">
+  <a href="https://github.com/SUDARSHANJADHAV2?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_Repositories-0d1117?style=for-the-badge&logo=github&logoColor=f97316" alt="Explore All Repositories" /></a>
+</p>
 
 ---
 
-## 🗺️ Journey Timeline
-
-```
-❯ git log --oneline --graph --journey
-```
-
-<br/>
-
+<!-- 🛠️ $ stack --verified -->
 <div align="center">
+  <p>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=1800&pause=1200&color=F59E0B&center=true&vCenter=true&width=460&height=38&lines=%24+stack+--verified" alt="stack --verified" />
+  </p>
 
-| Year | Milestone |
-|:----:|-----------|
-| **2019** | 🎒 S.S.C. @ Alphonsa School, Miraj — 78.2% |
-| **2022** | 📗 H.S.C. @ Parents Association Jr. College, Satara — 66.83% |
-| **2022** | 🎓 Started B.Tech CSE (AI) @ DKTE Ichalkaranji |
-| **Jan 2023** | 🟠 **First GitHub commit** |
-| **Jan 2024** | 🔥 **Unbroken contribution streak** starts |
-| **Jul 2024** | 🏛️ Elected **Secretary, AISA** — led 100+ peers |
-| **Jul 2024** | ⚡ Built **DPI Engine** — multithreaded Java packet inspector |
-| **Feb 2025** | 💰 Shipped **Payroll Management System** |
-| **Sep 2025** | 🌿 Started **KrushiAI** — final year capstone |
-| **Feb 2026** | 📰 **Published** in IJARCCE — peer-reviewed research |
-| **Jun 2026** | 🎓 **Graduated** — ready for next chapter |
-
-</div>
-
----
-
-
-## 🧩 LeetCode
-
-<div align="center">
-  <img src="./cards/leetcode.svg" alt="LeetCode stats" width="65%" />
-</div>
-
-<br/>
-
-<div align="center">
-
-**500+ problems solved in Java & C++**
-
-  <a href="https://leetcode.com/u/SUDARSHANJADHAV2/">
-    <img src="https://assets.leetcode.com/static_assets/marketing/2024-50.gif" height="80" alt="50 Days" />
-  </a>&nbsp;
-  <a href="https://leetcode.com/u/SUDARSHANJADHAV2/">
-    <img src="https://assets.leetcode.com/static_assets/marketing/2024-100.gif" height="80" alt="100 Days" />
-  </a>&nbsp;
-  <a href="https://leetcode.com/u/SUDARSHANJADHAV2/">
-    <img src="https://assets.leetcode.com/static_assets/marketing/2024-200.gif" height="80" alt="200 Days" />
-  </a>&nbsp;
-  <a href="https://leetcode.com/u/SUDARSHANJADHAV2/">
-    <img src="https://assets.leetcode.com/static_assets/others/25100.gif" height="80" alt="360 Days" />
-  </a>&nbsp;
-  <a href="https://leetcode.com/u/SUDARSHANJADHAV2/">
-    <img src="https://assets.leetcode.com/static_assets/marketing/365_new.gif" height="80" alt="365 Days" />
+  <p><b>Core Engineering &amp; Infrastructure</b></p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=java,py,cpp,c,js,mysql,mongodb,spring&perline=8" alt="Languages and Databases" />
   </a>
+  <br/><br/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,vite,nodejs,flask,fastapi,tensorflow,opencv,docker&perline=8" alt="Frameworks and ML" />
+  </a>
+  <br/><br/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=kubernetes,jenkins,linux,git,github,postman,vscode,idea&perline=8" alt="DevOps and Tools" />
+  </a>
+
+  <br/><br/>
+  <p><b>AI / ML, Data &amp; HPC Specialization</b></p>
+  <img src="https://img.shields.io/badge/Slurm-1e3a8a?style=for-the-badge" alt="Slurm" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=0d1117" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=google-colab&logoColor=0d1117" alt="Google Colab" />
+  <img src="https://img.shields.io/badge/H2%20DB-1E8BC3?style=for-the-badge" alt="H2 DB" />
+  <img src="https://img.shields.io/badge/SQL-00758F?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
 </div>
 
 ---
 
-
-## 🚀 What I'm Building Now
-
-```
-❯ roadmap --status current
-```
-
-<br/>
-
+<!-- 📊 $ system.status() — Live GitHub Metrics (Dark & Light Adaptive) -->
 <div align="center">
+  <p>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=1800&pause=1200&color=3FB950&center=true&vCenter=true&width=460&height=38&lines=%24+system.status%28%29" alt="system status" />
+  </p>
+
+  <!-- Streak Stats -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=SUDARSHANJADHAV2&hide_border=true&background=00000000&ring=F97316&fire=FF8C00&currStreakLabel=F97316&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E&stroke=30363D" />
+    <img width="68%" alt="Sudarshan's GitHub streak stats" src="https://streak-stats.demolab.com/?user=SUDARSHANJADHAV2&hide_border=true&background=00000000&ring=EA580C&fire=EA580C&currStreakLabel=EA580C&currStreakNum=1F2328&sideNums=1F2328&sideLabels=57606A&dates=57606A&stroke=D0D7DE" />
+  </picture>
+
+  <p><sub>🟠 <b>1,000+ day longest streak</b> · Building almost every day since Jan 2024</sub></p>
+
+  <br/>
+
+  <!-- Stats & Top Languages -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=SUDARSHANJADHAV2&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=F97316&icon_color=F97316&text_color=E6EDF3" />
+    <img height="185" alt="Sudarshan's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=SUDARSHANJADHAV2&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=EA580C&icon_color=EA580C&text_color=1F2328" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=SUDARSHANJADHAV2&layout=compact&hide_border=true&bg_color=00000000&title_color=F97316&text_color=E6EDF3" />
+    <img height="185" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SUDARSHANJADHAV2&layout=compact&hide_border=true&bg_color=00000000&title_color=EA580C&text_color=1F2328" />
+  </picture>
+
+  <br/><br/>
+
+  <!-- Activity Graph -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=SUDARSHANJADHAV2&bg_color=0d1117&color=e6edf3&line=f97316&point=3fb950&area=true&area_color=f97316&hide_border=true" />
+    <img width="96%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=SUDARSHANJADHAV2&bg_color=ffffff&color=1f2328&line=ea580c&point=1a7f37&area=true&area_color=ea580c&hide_border=true" />
+  </picture>
+
+  <br/><br/>
+
+  <!-- 🌌 3D Contribution Skyline (Requires .github/workflows/profile-3d.yml) -->
+  <img width="100%" src="https://raw.githubusercontent.com/SUDARSHANJADHAV2/SUDARSHANJADHAV2/main/profile-3d-contrib/profile-night-green.svg" alt="3D Contribution Skyline" />
+  <p><sub>Java · JavaScript · HTML · Jupyter Notebook · Python — stacked day by day.</sub></p>
+
+  <br/>
+
+  <!-- 🐍 Contribution Snake (Requires .github/workflows/snake.yml) -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SUDARSHANJADHAV2/SUDARSHANJADHAV2/output/github-snake-dark.svg" />
+    <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/SUDARSHANJADHAV2/SUDARSHANJADHAV2/output/github-snake.svg" />
+  </picture>
+</div>
+
+---
+
+<!-- 🧩 LeetCode -->
+<div align="center">
+  <p>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=1800&pause=1200&color=FFA116&center=true&vCenter=true&width=440&height=38&lines=%24+leetcode.stats%28%29" alt="leetcode stats" />
+  </p>
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/SUDARSHANJADHAV2?theme=dark&font=Fira%20Code&ext=heatmap" />
+    <img width="66%" alt="LeetCode stats and heatmap" src="https://leetcard.jacoblin.cool/SUDARSHANJADHAV2?theme=light&font=Fira%20Code&ext=heatmap" />
+  </picture>
+
+  <p><b>500+ problems solved in Java &amp; C++</b></p>
+
+  <a href="https://leetcode.com/u/SUDARSHANJADHAV2/"><img src="https://assets.leetcode.com/static_assets/marketing/2024-50.gif" height="72" alt="50 Days Badge" /></a>&nbsp;
+  <a href="https://leetcode.com/u/SUDARSHANJADHAV2/"><img src="https://assets.leetcode.com/static_assets/marketing/2024-100.gif" height="72" alt="100 Days Badge" /></a>&nbsp;
+  <a href="https://leetcode.com/u/SUDARSHANJADHAV2/"><img src="https://assets.leetcode.com/static_assets/marketing/2024-200.gif" height="72" alt="200 Days Badge" /></a>&nbsp;
+  <a href="https://leetcode.com/u/SUDARSHANJADHAV2/"><img src="https://assets.leetcode.com/static_assets/others/25100.gif" height="72" alt="LeetCode Streak Badge" /></a>&nbsp;
+  <a href="https://leetcode.com/u/SUDARSHANJADHAV2/"><img src="https://assets.leetcode.com/static_assets/marketing/365_new.gif" height="72" alt="365 Days Badge" /></a>
+</div>
+
+---
+
+<!-- 🗺️ Roadmap & Journey (Side by Side) -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=1800&pause=1200&color=F97316&center=true&vCenter=true&width=520&height=38&lines=%24+git+log+--graph+--journey" alt="journey" />
+</p>
+
+<table align="center" width="100%">
+<tr>
+<td width="55%" valign="top">
+
+### 📜 Milestones
+
+| Date | Milestone |
+|:----:|-----------|
+| **Jun 2026** | 🎓 Graduated B.Tech CSE (AI) @ DKTE Ichalkaranji |
+| **Feb 2026** | 📰 Published in **IJARCCE** (Vol. 15, Issue 2) |
+| **Sep 2025** | 🌿 Started **KrushiAI** capstone |
+| **Feb 2025** | 💰 Shipped **Payroll Management System** |
+| **Jul 2024** | ⚡ Built pure-Java **DPI Engine** |
+| **Jul 2024** | 🏛️ Elected **Secretary, AISA** (100+ peers) |
+| **Jan 2024** | 🔥 Started unbroken contribution streak |
+| **Jan 2023** | 🟠 First GitHub commit |
+| **2022** | 🎓 Started B.Tech CSE (AI) · H.S.C. 66.83% |
+| **2019** | 🎒 S.S.C. @ Alphonsa School, Miraj — 78.2% |
+
+</td>
+<td width="45%" valign="top">
+
+### 🚀 Currently Building
 
 | Status | Focus |
 |:------:|-------|
-| 🟠 **Active** | HPC Systems Administration (HPCSA) @ C-DAC ACTS Pune |
-| 🟢 **Active** | Expanding KrushiAI with multilingual support |
-| 🟡 **Planned** | Deep dive into Distributed Systems & System Design |
-| ⚪ **Upcoming** | Open source contributions in Java / ML tooling |
+| 🟠 **Active** | HPC Systems Administration (HPCSA) @ **C-DAC ACTS Pune** |
+| 🟢 **Active** | Expanding **KrushiAI** with multilingual support |
+| 🟡 **Planned** | Deep dive into Distributed Systems &amp; System Design |
+| ⚪ **Upcoming** | Open-source contributions in Java &amp; ML tooling |
 
-</div>
-
----
-
-## 🤝 Connect & Collaborate
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/sudarshan-santaji-jadhav/">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>&nbsp;
-<a href="mailto:officialsudarshanjadhav@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Drop%20a%20Mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>&nbsp;
-<a href="https://x.com/SUDARSHAN2171">
-  <img src="https://img.shields.io/badge/Twitter-Say%20Hi-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<a href="https://www.hackerrank.com/profile/SUDARSHAN2171">
-  <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-</a>&nbsp;
-<a href="https://www.codechef.com/users/sudarshan2171">
-  <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-</a>&nbsp;
-<a href="https://instagram.com/sudarshan.jadhav.2">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-</div>
+</td>
+</tr>
+</table>
 
 ---
 
+<!-- 🤝 Connect -->
 <div align="center">
+  <h2>🤝 Let's connect</h2>
 
-```
-╔══════════════════════════════════════════════════════════════╗
-║                                                              ║
-║   "I don't just want to use technology —                     ║
-║    I want to understand it, build it,                        ║
-║    and improve lives through it."                            ║
-║                                                 — Sudarshan  ║
-╚══════════════════════════════════════════════════════════════╝
-```
+  <a href="https://www.linkedin.com/in/sudarshan-santaji-jadhav/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:officialsudarshanjadhav@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>&nbsp;
+  <a href="https://x.com/SUDARSHAN2171"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>&nbsp;
+  <a href="https://www.hackerrank.com/profile/SUDARSHAN2171"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>&nbsp;
+  <a href="https://www.codechef.com/users/sudarshan2171"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>&nbsp;
+  <a href="https://instagram.com/sudarshan.jadhav.2"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
-<br/>
+  <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=120&section=footer&animation=fadeIn" width="100%"/>
+  > *"I don't just want to use technology — I want to understand it, build it, and improve lives through it."* — **Sudarshan Jadhav**
 
+  <br/>
+
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f97316,55:7c2d12,100:0d1117&height=120&section=footer&animation=fadeIn" alt="Footer" />
 </div>
