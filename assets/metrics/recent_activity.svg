@@ -1,59 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 270" width="880" height="270">
   <defs>
     <linearGradient id="actBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0a0e17" />
-      <stop offset="50%" stop-color="#0d1117" />
-      <stop offset="100%" stop-color="#14100c" />
+      <stop offset="0%" stop-color="#0a0e17"/>
+      <stop offset="50%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#14100c"/>
     </linearGradient>
   </defs>
-
   <style>
     .mono { font-family: 'Fira Code', 'SF Mono', Consolas, Monaco, monospace; }
     .title { font-size: 13px; font-weight: 700; fill: #f97316; letter-spacing: 1px; }
-    .time { font-size: 11px; fill: #8b949e; }
+    .time { font-size: 11px; fill: #6e7681; }
     .desc { font-size: 12px; font-weight: 500; fill: #e6edf3; }
     .badge { font-size: 10px; font-weight: 700; letter-spacing: 0.5px; }
   </style>
-
-  
-  <rect x="1" y="1" width="878" height="268" rx="12" fill="url(#actBg)" stroke="#7c2d12" stroke-width="1.5" />
-
-  
-  <text x="32" y="34" class="mono title">&gt; TELEMETRY :: LIVE ACTIVITY FEED &amp; KEY MILESTONES</text>
-  <line x1="32" y1="44" x2="848" y2="44" stroke="#30363d" stroke-width="1" />
-
-  
-  <rect x="32" y="58" width="816" height="34" rx="6" fill="#12161f" stroke="#30363d" stroke-width="0.8" />
-  <rect x="42" y="66" width="96" height="18" rx="4" fill="#f9731622" stroke="#f97316" stroke-width="1" />
-  <text x="90" y="79" class="mono badge" fill="#f97316" text-anchor="middle">ACTIVE</text>
-  <text x="152" y="79" class="mono desc">Building SecureHPC-Ops multi-user HPC cluster @ C-DAC Pune</text>
-  <text x="836" y="79" class="mono time" text-anchor="end">PGCP-HPCSA</text>
-
-  
-  <rect x="32" y="98" width="816" height="34" rx="6" fill="#12161f" stroke="#30363d" stroke-width="0.8" />
-  <rect x="42" y="106" width="96" height="18" rx="4" fill="#3fb95022" stroke="#3fb950" stroke-width="1" />
-  <text x="90" y="119" class="mono badge" fill="#3fb950" text-anchor="middle">ACTIVE</text>
-  <text x="152" y="119" class="mono desc">Expanding KrushiAI with multilingual disease detection support</text>
-  <text x="836" y="119" class="mono time" text-anchor="end">Python · TF</text>
-
-  
-  <rect x="32" y="138" width="816" height="34" rx="6" fill="#12161f" stroke="#30363d" stroke-width="0.8" />
-  <rect x="42" y="146" width="96" height="18" rx="4" fill="#f59e0b22" stroke="#f59e0b" stroke-width="1" />
-  <text x="90" y="159" class="mono badge" fill="#f59e0b" text-anchor="middle">PUBLISHED</text>
-  <text x="152" y="159" class="mono desc">IJARCCE Vol. 15, Issue 2 — DOI 10.17148/IJARCCE.2026.15204</text>
-  <text x="836" y="159" class="mono time" text-anchor="end">Feb 2026</text>
-
-  
-  <rect x="32" y="178" width="816" height="34" rx="6" fill="#12161f" stroke="#30363d" stroke-width="0.8" />
-  <rect x="42" y="186" width="96" height="18" rx="4" fill="#10b98122" stroke="#10b981" stroke-width="1" />
-  <text x="90" y="199" class="mono badge" fill="#10b981" text-anchor="middle">SHIPPED</text>
-  <text x="152" y="199" class="mono desc">Pure-Java DPI Engine (4 FastPath workers, TLS/DNS/HTTP)</text>
-  <text x="836" y="199" class="mono time" text-anchor="end">Java · L7</text>
-
-  
-  <rect x="32" y="218" width="816" height="34" rx="6" fill="#12161f" stroke="#30363d" stroke-width="0.8" />
-  <rect x="42" y="226" width="96" height="18" rx="4" fill="#fb923c22" stroke="#fb923c" stroke-width="1" />
-  <text x="90" y="239" class="mono badge" fill="#fb923c" text-anchor="middle">GRADUATED</text>
-  <text x="152" y="239" class="mono desc">Completed B.Tech CSE (AI) @ DKTE Ichalkaranji</text>
-  <text x="836" y="239" class="mono time" text-anchor="end">Jun 2026</text>
+  <rect x="1" y="1" width="878" height="268" rx="12" fill="url(#actBg)" stroke="#7c2d12" stroke-width="1.5"/>
+  <text x="32" y="34" class="mono title">&gt; TELEMETRY :: LIVE ACTIVITY FEED &amp; REAL-TIME EVENTS</text>
+  <line x1="32" y1="44" x2="848" y2="44" stroke="#30363d" stroke-width="1"/>
+  <rect x="32" y="58" width="816" height="34" rx="6" fill="#12161f" stroke="#30363d" stroke-width="0.8"/>
+  <rect x="42" y="66" width="96" height="18" rx="4" fill="#f9731622" stroke="#f97316" stroke-width="1"/>
+  <text x="90" y="79" class="mono badge" fill="#f97316" text-anchor="middle">PUSHED</text>
+  <text x="152" y="79" class="mono desc">Pushed updates to SUDARSHANJADHAV2/SUDARSHANJADHAV2</text>
+  <text x="836" y="79" class="mono time" text-anchor="end">1d ago</text>
+  <rect x="32" y="98" width="816" height="34" rx="6" fill="#12161f" stroke="#30363d" stroke-width="0.8"/>
+  <rect x="42" y="106" width="96" height="18" rx="4" fill="#f9731622" stroke="#f97316" stroke-width="1"/>
+  <text x="90" y="119" class="mono badge" fill="#f97316" text-anchor="middle">PUSHED</text>
+  <text x="152" y="119" class="mono desc">Pushed updates to SUDARSHANJADHAV2/SUDARSHANJADHAV2</text>
+  <text x="836" y="119" class="mono time" text-anchor="end">1d ago</text>
+  <rect x="32" y="138" width="816" height="34" rx="6" fill="#12161f" stroke="#30363d" stroke-width="0.8"/>
+  <rect x="42" y="146" width="96" height="18" rx="4" fill="#f9731622" stroke="#f97316" stroke-width="1"/>
+  <text x="90" y="159" class="mono badge" fill="#f97316" text-anchor="middle">PUSHED</text>
+  <text x="152" y="159" class="mono desc">Pushed updates to SUDARSHANJADHAV2/SUDARSHANJADHAV2</text>
+  <text x="836" y="159" class="mono time" text-anchor="end">1d ago</text>
+  <rect x="32" y="178" width="816" height="34" rx="6" fill="#12161f" stroke="#30363d" stroke-width="0.8"/>
+  <rect x="42" y="186" width="96" height="18" rx="4" fill="#f9731622" stroke="#f97316" stroke-width="1"/>
+  <text x="90" y="199" class="mono badge" fill="#f97316" text-anchor="middle">PUSHED</text>
+  <text x="152" y="199" class="mono desc">Pushed updates to SUDARSHANJADHAV2/SUDARSHANJADHAV2</text>
+  <text x="836" y="199" class="mono time" text-anchor="end">1d ago</text>
+  <rect x="32" y="218" width="816" height="34" rx="6" fill="#12161f" stroke="#30363d" stroke-width="0.8"/>
+  <rect x="42" y="226" width="96" height="18" rx="4" fill="#f9731622" stroke="#f97316" stroke-width="1"/>
+  <text x="90" y="239" class="mono badge" fill="#f97316" text-anchor="middle">PUSHED</text>
+  <text x="152" y="239" class="mono desc">Pushed updates to SUDARSHANJADHAV2/SUDARSHANJADHAV2</text>
+  <text x="836" y="239" class="mono time" text-anchor="end">1d ago</text>
 </svg>
